@@ -1,0 +1,5 @@
+{
+  "name": "IMAGE MAGIC EDITOR",
+  "description": "A powerful AI image editor powered by Gemini. Restore photos, change backgrounds, generate ID photos, and more using text prompts and drag-and-drop functionality.",
+  "requestFramePermissions": []
+}
